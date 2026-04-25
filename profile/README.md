@@ -1,3 +1,6 @@
+<img width="4701" height="796" alt="AK cover - linkedin-company-01" src="https://github.com/user-attachments/assets/83dfd19b-e50c-49ab-b182-d155821c55a2" />
+
+
 <div align="center">
 
 ```
